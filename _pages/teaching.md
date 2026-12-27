@@ -11,5 +11,5 @@ nav_order: 5
 
 **Teaching Assistant** at [Mines Paris – PSL](https://en.wikipedia.org/wiki/Mines_Paris_%E2%80%93_PSL)
 
-- **Analysis I** – [Bachelor of Science and Engineering](https://www.minesparis.psl.eu/en/education/i-be3/))
-- **Linear Algebra I** – [Bachelor of Science and Engineering](https://www.minesparis.psl.eu/en/education/i-be3/))
+- **Analysis I** – [Bachelor of Science and Engineering](https://www.minesparis.psl.eu/en/education/i-be3/)
+- **Linear Algebra I** – [Bachelor of Science and Engineering](https://www.minesparis.psl.eu/en/education/i-be3/)
